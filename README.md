@@ -4,6 +4,9 @@
 
 Implementa un generador y resolvedor de Sudoku utilizando **backtracking con heuristicas** de inteligencia artificial.
 
+### Proyecto compilado 
+![imagen del proyectos compilados ](readMeIMG/img1.png "imagen del proyecto compilado")
+
 ## Estructura del proyecto
 
 ```
